@@ -2,7 +2,7 @@
 
 Forward Deployed Engineer (ex-Syntalith.ai), based in Leiden, Netherlands. I design and run AI agent systems.
 
-- **Main project:** a self-hosted multi-agent system on Hermes Agent (15 agent profiles), mainly for my own job search. It collects vacancies, grades them, drafts and reviews applications, and reports to me through a Telegram assistant.
+- **Main project:** a self-hosted multi-agent system on Hermes Agent (15 agent profiles), mainly for my own job search. It collects and grades vacancies, then reports to me through a Telegram assistant. A second set of agents drafts application packages; that part is still being tuned.
 - **How it gets built:** a design agent specifies each change, a coding agent builds it in its own git worktree, a separate reviewer agent approves the exact commit, and an operator agent deploys it. The reviewer cannot commit or merge.
 - **The pipeline code is private.** The write-ups are public:
   - [Portfolio](https://portfolio-delta-seven-82.vercel.app)
