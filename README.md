@@ -1,6 +1,6 @@
 # Kyryll Nehaturov
 
-Forward Deployed Engineer (ex-Syntalith.ai), based in Leiden, Netherlands. I design and run AI agent systems.
+Forward Deployed Engineer at Syntalith.ai (part-time, since August 2025), based in Leiden, Netherlands. I design and run AI agent systems.
 
 - **Main project:** a self-hosted multi-agent system on Hermes Agent (15 agent profiles), mainly for my own job search. It collects and grades vacancies, then reports to me through a Telegram assistant. A second set of agents drafts application packages; that part is still being tuned.
 - **How it gets built:** an end-to-end production loop. A design agent specifies each change, a coding agent builds it in its own git worktree, a separate reviewer agent approves the exact commit, and an operator agent deploys it. The reviewer cannot commit or merge. My part is the system.
